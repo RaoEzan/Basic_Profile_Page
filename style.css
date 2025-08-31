@@ -1,0 +1,186 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #043650;
+  scroll-behavior: smooth;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 25px;
+}
+
+/* Header */
+header {
+  background: #0d5775;
+  color: #fff;
+  padding: 22px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo {
+  float: left;
+  font-size: 20px;
+}
+
+header nav {
+  float: right;
+  position: relative;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+header nav ul li a:hover {
+  color: #f39c12;
+}
+
+/* Hamburger icon */
+.menu-btn {
+  display: none;
+  font-size: 22px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Sections */
+section {
+  padding: 60px 0;
+  text-align: center;
+}
+
+section h2 {
+  margin-bottom: 2px;
+  font-size: 28px;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #f39c12;
+  margin: 10px auto 0;
+}
+
+/* About */
+.profile-pic {
+  border-radius: 50%;
+  margin: 20px 0;
+  transition: 0.3s;
+}
+
+.profile-pic:hover {
+  transform: scale(1.1);
+}
+
+/* Skills */
+.skills-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 30px;
+}
+
+.skills-list li {
+  background: #f4f4f4;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.skills-list li:hover {
+  background: #f39c12;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+span{
+  /* background: #0d5775; */
+  color:  #0d5775;
+  font-size: larger;
+}
+
+footer {
+  background: #0d5775;
+  color: #fff;
+  text-align: center;
+  padding: 2px;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #f39c12;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header nav ul {
+    display: none;
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    padding: 10px;
+    border-radius: 5px;
+  }
+
+  header nav ul.show {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  header .logo {
+    float: none;
+    text-align: center;
+  }
+
+  header nav {
+    float: none;
+    text-align: center;
+  }
+
+  .skills-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
